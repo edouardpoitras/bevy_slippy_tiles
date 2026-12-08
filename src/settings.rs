@@ -1,4 +1,6 @@
-use bevy::prelude::{Resource, Transform};
+use bevy::prelude::Resource;
+#[cfg(feature = "display")]
+use bevy::prelude::Transform;
 use std::{path::PathBuf, time::Duration};
 
 macro_rules! generate_slippy_tiles_settings {
