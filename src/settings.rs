@@ -1,4 +1,8 @@
-use bevy::prelude::{Resource, Transform};
+use bevy::prelude::Resource;
+// The tile placement offset uses Transform only with display enabled.
+// Gate the import to avoid an unused-import warning in download-only builds.
+#[cfg(feature = "display")]
+use bevy::prelude::Transform;
 use std::{path::PathBuf, time::Duration};
 
 macro_rules! generate_slippy_tiles_settings {
